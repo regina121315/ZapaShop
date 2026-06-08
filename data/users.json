@@ -25,5 +25,14 @@
     "role": "user",
     "passwordHash": "c2807d0d6a3dafd700c5e060bcbbf7f0441e6ffc6bea6f30b58332e99cea3d674883fca7d64610cecf9615b5eb141cac8268c0d93d961dbd7b80d2f8704feae4",
     "createdAt": "2026-05-06T20:42:10.277Z"
+  },
+  {
+    "id": "75cde5a7e6f13d03546c27f1",
+    "name": "yair",
+    "email": "levy@gmail.com",
+    "phone": "123456789",
+    "role": "user",
+    "passwordHash": "c4cc6384d551a1e3259be139e590d80c78cdbf9cbdc2487ccd971232ed4b84dd32821526ea152c2318a968ef232703f6952a6c867a882c9a76c587528fb419ae",
+    "createdAt": "2026-06-08T23:40:29.838Z"
   }
 ]
